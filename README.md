@@ -1,3 +1,6 @@
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ﻿# 🌊 LionSight AUV - Otonom Deniz Ekosistemi Koruyucusu (Genişletilmiş Versiyon)
 
 ![LionSight AUV Hero Banner](lionsight_auv_banner.png)
